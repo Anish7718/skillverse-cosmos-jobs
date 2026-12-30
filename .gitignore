@@ -1,0 +1,17 @@
+﻿.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+*.bak
+*.bak-*
+_local_safety_backup_*/
+*.log
